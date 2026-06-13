@@ -1,0 +1,17 @@
+case,variant,threads,pdf,runs,mean_seconds,stdev_seconds,min_seconds,max_seconds
+simple,vanilla,,profile-corpus/simple_text_120p.pdf,5,0.168450,0.002167,0.166484,0.172076
+simple,ordered-threaded,1,profile-corpus/simple_text_120p.pdf,5,0.120720,0.007002,0.115605,0.132812
+simple,ordered-threaded,4,profile-corpus/simple_text_120p.pdf,5,0.036545,0.000651,0.035781,0.037232
+simple,ordered-threaded,0,profile-corpus/simple_text_120p.pdf,5,0.027057,0.000480,0.026536,0.027769
+simple,unordered-threaded,1,profile-corpus/simple_text_120p.pdf,5,0.044090,0.000487,0.043350,0.044631
+simple,unordered-threaded,2,profile-corpus/simple_text_120p.pdf,5,0.026655,0.001378,0.025556,0.029055
+simple,unordered-threaded,4,profile-corpus/simple_text_120p.pdf,5,0.016219,0.000124,0.016037,0.016337
+simple,unordered-threaded,0,profile-corpus/simple_text_120p.pdf,5,0.013260,0.001162,0.012346,0.015273
+columns,vanilla,,profile-corpus/columns_80p.pdf,5,0.113443,0.000697,0.112848,0.114474
+columns,ordered-threaded,1,profile-corpus/columns_80p.pdf,5,0.080123,0.001553,0.079150,0.082832
+columns,ordered-threaded,4,profile-corpus/columns_80p.pdf,5,0.027246,0.000622,0.026510,0.028029
+columns,ordered-threaded,0,profile-corpus/columns_80p.pdf,5,0.022761,0.001272,0.021004,0.024433
+columns,unordered-threaded,1,profile-corpus/columns_80p.pdf,5,0.030187,0.000899,0.029158,0.031144
+columns,unordered-threaded,2,profile-corpus/columns_80p.pdf,5,0.018725,0.001029,0.017906,0.020497
+columns,unordered-threaded,4,profile-corpus/columns_80p.pdf,5,0.012933,0.000673,0.011983,0.013454
+columns,unordered-threaded,0,profile-corpus/columns_80p.pdf,5,0.011893,0.001298,0.010109,0.013228
